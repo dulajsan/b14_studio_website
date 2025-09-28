@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/b14_studio_website/static/css/main.db49b407.css",
+    "main.js": "/b14_studio_website/static/js/main.1d169ede.js",
+    "index.html": "/b14_studio_website/index.html",
+    "main.db49b407.css.map": "/b14_studio_website/static/css/main.db49b407.css.map",
+    "main.1d169ede.js.map": "/b14_studio_website/static/js/main.1d169ede.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db49b407.css",
+    "static/js/main.1d169ede.js"
+  ]
+}
