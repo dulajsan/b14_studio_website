@@ -2,6 +2,10 @@
   "name": "react-tailwind-app",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://dulajsan.github.io/b14_studio_website",
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "lucide-react": "^0.544.0",
     "react": "^18.2.0",
