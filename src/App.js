@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight, Mail, Phone, MapPin, Send, Camera, Star, Play } from 'lucide-react';
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 const App = () => {
   // Image slider state
